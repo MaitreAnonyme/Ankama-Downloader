@@ -26,10 +26,10 @@ Terminal (Webtoons): python WebtoonsDownloader.py
 
 
 VideoDownloader.py :
-	- Go to a video page in the launcher and return to the terminal to configure the download.
+- Go to a video page in the launcher and return to the terminal to configure the download.
 	
 WebtoonsDownloader.py :
-	- 1. Press 'R' to start scanning the images.
-	- 2. Open the chapter you want to read and scroll through the images.
-	- 3. Press 'Q' when you have finished reading.
+- 1. Press 'R' to start scanning the images.
+- 2. Open the chapter you want to read and scroll through the images.
+- 3. Press 'Q' when you have finished reading.
 
